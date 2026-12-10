@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #f3f0fa;
+    font-family: Arial, sans-serif;
+}
+
+.main-heading {
+    background: #76549e;
+    color: white;
+    padding: 35px 15px;
+    margin-top: 35px;
+    border-radius: 18px;
+}
+
+.main-heading i {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.main-heading h2 {
+    font-weight: bold;
+}
+
+.main-heading p {
+    margin-bottom: 0;
+    color: #eee5f7;
+}
+
+.todo-box {
+    background: white;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(70, 40, 100, 0.10);
+}
+
+.todo-box h4 {
+    color: #76549e;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.todo-box label {
+    color: #5e4a75;
+    font-weight: bold;
+}
+
+.todo-box .form-control {
+    height: 45px;
+    border: 1px solid #dcd0eb;
+    border-radius: 8px;
+}
+
+.todo-box .form-control:focus {
+    border-color: #9674bc;
+    box-shadow: 0 0 5px #d8c5ed;
+}
+
+.btn-add {
+    background: #76549e;
+    color: white;
+    padding: 11px;
+    border-radius: 8px;
+}
+
+.btn-add:hover {
+    background: #624286;
+    color: white;
+}
+
+.btn-update {
+    background: #e59bb5;
+    color: white;
+    padding: 11px;
+    border-radius: 8px;
+}
+
+.btn-update:hover {
+    background: #d780a0;
+    color: white;
+}
+
+.task-section {
+    max-width: 700px;
+    margin: 35px auto;
+}
+
+.task-section h4 {
+    color: #76549e;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#todoContainer .list-group-item {
+    border: none;
+    border-left: 5px solid #a789c9;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 13px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(70, 40, 100, 0.08);
+}
+
+.completed {
+    color: #249b78;
+    text-decoration: line-through;
+}
+
+.not-completed {
+    color: #59436f;
+}
+
+.badge {
+    padding: 7px 10px;
+    border-radius: 20px;
+    margin-left: 7px;
+}
+
+.btn-info {
+    background: #9674bc;
+    border: none;
+}
+
+.btn-danger {
+    background: #e58ca8;
+    border: none;
+}
+
+.btn-info:hover,
+.btn-danger:hover {
+    opacity: 0.85;
+}
+
+@media(max-width: 576px) {
+
+    .main-heading {
+        margin-top: 15px;
+        padding: 25px 10px;
+    }
+
+    .todo-box {
+        padding: 20px;
+    }
+
+    #todoContainer .list-group-item {
+        padding: 12px;
+    }
+
+    #todoContainer .btn {
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+}
